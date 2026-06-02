@@ -23,3 +23,4 @@ app.listen(PORT, () => {
   console.log('╚═══════════════════════════════════════════════╝');
   console.log(`\n  👉 Mở trình duyệt: http://localhost:${PORT}\n`);
 });
+export default app;
